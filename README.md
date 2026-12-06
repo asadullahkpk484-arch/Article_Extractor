@@ -170,11 +170,18 @@ Article_Extractor/
    ```
 Author
 Name: Asadullah
+
 University: University of Sargodha
+
 Degree Program: BS Software Engineering
-Current Semester: 3rd Semester  
+
+Current Semester: 3rd Semester
+
 Internship Project
+
 This project was developed as part of an internship at LIMAX. It was assigned as a company internship project and provided practical experience in Python-based web scraping, working with RSS feeds and XML sitemaps, extracting article metadata, cleaning data, and exporting information to CSV files.
 
+
 Project: Static Website Article Extractor Using Python
+
 Project Context: Internship project at LIMAX

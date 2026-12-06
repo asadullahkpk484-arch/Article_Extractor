@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.py[cod]
+logs/
+*.log
+output/*backup*.csv
+output/*demo*.csv
+.env
